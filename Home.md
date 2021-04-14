@@ -1,7 +1,7 @@
 Welcome to the R09521715&_ProjectA wiki!
 Contents 
 
-Major Functions
+**Major Functions**
 
 1. Car Model 
 1. Car Motion Behavior
@@ -9,7 +9,7 @@ Major Functions
 1. Collision Detection [Car]
 1. Parking Simulation  
 
-Additional works 
+**Additional works** 
 
 1. Driver Motion Behavior
 1. Collision Detection [Driver]
@@ -17,14 +17,14 @@ Additional works
 1. Parking Sensor 
 1. Scene Rendering 
 
-Team Work Division 
+**Team Work Division** 
 
-R09521715 Seau Chen Houng: 
+_R09521715 Seau Chen Houng_: 
 * Parking Simulation
 * Parking Sensor 
 * Scene Rendering  
 
-R09521616 Jiawen Yu:
+_R09521616 Jiawen Yu_:
 * Driver Motion Behavior
 * Collision Detection [Driver]
 * Driver Spawning & Checking
