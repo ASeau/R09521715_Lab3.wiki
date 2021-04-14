@@ -18,19 +18,19 @@ Welcome to the R09521715&_ProjectA wiki!
 
 ## **Additional works** 
 
-1. Driver Motion Behavior
+* Driver Motion Behavior
 
-1. ![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/drivermotion.gif)
+![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/drivermotion.gif)
 
-1. Collision Detection [Driver]
-1. Driver Checking & Spawning
+* Collision Detection [Driver]
+* Driver Checking & Spawning
 
-1. ![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/spawn.gif)
+![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/spawn.gif)
 
-1. Parking Sensor 
-1. Scene Rendering 
+* Parking Sensor 
+* Scene Rendering 
 
-1. ![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/scenerender.gif)
+![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/scenerender.gif)
 
 
 ***
