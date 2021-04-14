@@ -21,6 +21,8 @@ Welcome to the R09521715&_ProjectA wiki!
 1. Driver Motion Behavior
 1. Collision Detection [Driver]
 1. Driver Checking & Spawning
+![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/spawn.gif)
+
 1. Parking Sensor 
 1. Scene Rendering 
 
