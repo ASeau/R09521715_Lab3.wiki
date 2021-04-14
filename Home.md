@@ -38,6 +38,5 @@ _R09521715 **Seau Chen Houng**_:
 
 _R09521616 **Jiawen Yu**_:
 * Driver Motion Behavior
-
 * Collision Detection [Driver]
 * Driver Checking & Spawning
