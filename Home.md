@@ -19,12 +19,12 @@ Contents
 
 **Team Work Division** 
 
-_R09521715 Seau Chen Houng_: 
+_R09521715 **Seau Chen Houng**_: 
 * Parking Simulation
 * Parking Sensor 
 * Scene Rendering  
 
-_R09521616 Jiawen Yu_:
+_R09521616 **Jiawen Yu**_:
 * Driver Motion Behavior
 * Collision Detection [Driver]
 * Driver Checking & Spawning
