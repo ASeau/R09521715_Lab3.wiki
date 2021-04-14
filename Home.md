@@ -1,5 +1,6 @@
 Welcome to the R09521715&_ProjectA wiki!
-Contents 
+
+### Contents 
 
 **Major Functions**
 
