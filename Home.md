@@ -16,6 +16,9 @@ Welcome to the R09521715&_ProjectA wiki!
 * Collision Detection [Car]
 * Parking Simulation  
 
+![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/parking.PNG)
+
+
 ***
 
 
