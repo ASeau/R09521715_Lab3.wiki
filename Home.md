@@ -9,6 +9,9 @@ Welcome to the R09521715&_ProjectA wiki!
 
 1. Car Model 
 1. Car Motion Behavior
+
+![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/carbehavior.gif)
+
 1. Key Board Control
 1. Collision Detection [Car]
 1. Parking Simulation  
@@ -25,6 +28,8 @@ Welcome to the R09521715&_ProjectA wiki!
 * Collision Detection [Driver]
 
 ![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/drivercollision.gif)
+
+![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/pedcollision.gif)
 
 * Driver Checking & Spawning
 
