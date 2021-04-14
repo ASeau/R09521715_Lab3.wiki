@@ -13,6 +13,7 @@ Set up wheel and car body collider, with rigid body physics applied onto the mod
 * Car Motion Behavior:
 
 Set up car motion using parameters:
+
 acceleration, deceleration, wheel rotation, angular acceleration, minimum and maximum velocity 
 Calculate car body transformation (translation), wheel local and global rotation. 
 
@@ -46,25 +47,30 @@ If the car fulfils the parking condition check (i.e is properly parked), then a 
 
 ![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/spawn.gif)
 
-* Driver Motion Behavior
+* Driver Motion Behavior:
+
 The driver is modeled using the same motion behavior minus the wheel acceleration component.  
 
 ![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/drivermotion.gif)
 
-* Collision Detection [Driver]
+* Collision Detection [Driver]:
+
 The driver is set up using a 2D collider and rigid body motion is applied. Collisions are marked in red using the renderer.material.color change function.
 
 ![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/drivercollision.gif)
 
 ![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/pedcollision.gif)
 
-* Parking Sensor 
-The forward and backward car sensors are modelled using the raycast2D function, and given a sensor range to automatically stop the car when the car is within range. The stopped car will change to orange for player feedback.  
+* Parking Sensor:
+
+The forward and backward car sensors are modelled using the raycast2D function, and given a sensor range to automatically stop the car when the car is within range. The stopped car will change to orange for player feedback. 
+ 
 ![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/sensor10.gif)
 
 ![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/sensorreverse.gif)
 
-* Scene Rendering 
+* Scene Rendering:
+
 Scene is setup with global and local lights for effect. 
 ![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/scenerender.gif)
 
