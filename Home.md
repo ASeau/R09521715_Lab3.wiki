@@ -55,6 +55,8 @@ _R09521715 **Seau Chen Houng**_:
 
 * Scene Rendering
 
+![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/noscene.PNG)
+
 ***
 
 _R09521616 **Jiawen Yu**_:
