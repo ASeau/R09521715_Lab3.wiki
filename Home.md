@@ -5,7 +5,7 @@ Welcome to the R09521715&_ProjectA wiki!
 ***
 
 
-**Major Functions**
+## **Major Functions**
 
 1. Car Model 
 1. Car Motion Behavior
@@ -16,7 +16,7 @@ Welcome to the R09521715&_ProjectA wiki!
 ***
 
 
-**Additional works** 
+## **Additional works** 
 
 1. Driver Motion Behavior
 1. Collision Detection [Driver]
@@ -27,7 +27,7 @@ Welcome to the R09521715&_ProjectA wiki!
 ***
 
 
-**Team Work Division** 
+## **Team Work Division** 
 
 _R09521715 **Seau Chen Houng**_: 
 * Parking Simulation
