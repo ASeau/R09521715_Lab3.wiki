@@ -33,6 +33,7 @@ Welcome to the R09521715&_ProjectA wiki!
 * Parking Sensor 
 
 ![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/sensor10.gif)
+![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/sensorreverse.gif)
 
 * Scene Rendering 
 
@@ -52,7 +53,6 @@ _R09521715 **Seau Chen Houng**_:
 * Parking Sensor
 
 ![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/Car%20sensor.png)
-![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/sensorreverse.gif)
 
 * Scene Rendering
 
