@@ -7,14 +7,14 @@ Welcome to the R09521715&_ProjectA wiki!
 
 ## **Major Functions**
 
-1. Car Model 
-1. Car Motion Behavior
+* Car Model 
+* Car Motion Behavior
 
 ![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/carbehavior.gif)
 
-1. Key Board Control
-1. Collision Detection [Car]
-1. Parking Simulation  
+* Key Board Control
+* Collision Detection [Car]
+* Parking Simulation  
 
 ***
 
