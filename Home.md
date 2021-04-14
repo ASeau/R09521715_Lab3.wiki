@@ -28,6 +28,9 @@ Welcome to the R09521715&_ProjectA wiki!
 ![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/spawn.gif)
 
 * Parking Sensor 
+
+![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/sensor10.gif)
+
 * Scene Rendering 
 
 ![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/scenerender.gif)
