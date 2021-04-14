@@ -7,24 +7,30 @@ Welcome to the R09521715 & R09521616 \\ICG2021_ProjectA wiki!
 
 ## **Major Functions**
 * Car Model: 
+
 Set up wheel and car body collider, with rigid body physics applied onto the model.  
+
 * Car Motion Behavior:
+
 Set up car motion using parameters:
 acceleration, deceleration, wheel rotation, angular acceleration, minimum and maximum velocity 
 Calculate car body transformation (translation), wheel local and global rotation. 
 
 ![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/carbehavior.gif)
 
-* Key Board Control
+* Key Board Control:
+
 W,S,A,D keys are used for forward, backward, turning of the forward wheels towards the right and left side of the car respectively. 
 Left Shift is used for resetting the forward wheel turning angle. 
 Space is used for car braking.  
 
-* Collision Detection [Car]
+* Collision Detection [Car]:
+
 Collision2D functions are implemented in 2 categories:
 OnTrigger functions and OnCollision functions, which are respectively used for checking boundary conditions(Checkpoint condition fulfilment and successful parking) and calling reactions when entering, staying or leaving a collision event.
 
-* Parking Simulation  
+* Parking Simulation:
+ 
 Parking check is achieved through checking the condition:
 if entity(car object)'s center point is within the bounds of a predetermined box that is center of the parking lot.   
 if the condition is fulfilled, then the car's renderer is called to change the color of the car body to green. 
@@ -34,7 +40,8 @@ if the condition is fulfilled, then the car's renderer is called to change the c
 ***
 
 ## **Additional works** 
-* Driver Checking & Spawning
+* Driver Checking & Spawning:
+
 If the car fulfils the parking condition check (i.e is properly parked), then a driver of the car can be spawned in. This acts as a feedback to the player and a precondition to complete the scenario. Press N to spawn in the driver. 
 
 ![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/spawn.gif)
