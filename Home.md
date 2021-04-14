@@ -13,6 +13,9 @@ Welcome to the R09521715&_ProjectA wiki!
 1. Collision Detection [Car]
 1. Parking Simulation  
 
+***
+
+
 **Additional works** 
 
 1. Driver Motion Behavior
@@ -21,12 +24,17 @@ Welcome to the R09521715&_ProjectA wiki!
 1. Parking Sensor 
 1. Scene Rendering 
 
+***
+
+
 **Team Work Division** 
 
 _R09521715 **Seau Chen Houng**_: 
 * Parking Simulation
 * Parking Sensor 
 * Scene Rendering  
+
+***
 
 _R09521616 **Jiawen Yu**_:
 * Driver Motion Behavior
