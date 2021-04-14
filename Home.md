@@ -34,10 +34,7 @@ Welcome to the R09521715&_ProjectA wiki!
 _R09521715 **Seau Chen Houng**_: 
 * Parking Simulation
 ![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/Car%20parking%20simulation.png)
-
 * Parking Sensor
-![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/Car%20sensor.png)
-
 * Scene Rendering
 
 ***
