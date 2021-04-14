@@ -40,4 +40,6 @@ _R09521616 **Jiawen Yu**_:
 * Driver Motion Behavior
 ![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/Owner%20control.png)
 * Collision Detection [Driver]
+![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/Driver%20collision%20Detection.png)
 * Driver Checking & Spawning
+![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/Checking%20%26%20Spawning.png)
