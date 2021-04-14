@@ -52,6 +52,7 @@ _R09521715 **Seau Chen Houng**_:
 * Parking Sensor
 
 ![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/Car%20sensor.png)
+![](https://github.com/ASeau/R09521715_Lab3/blob/main/ReportPics/sensorreverse.gif)
 
 * Scene Rendering
 
